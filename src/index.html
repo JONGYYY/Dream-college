@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DreamCollege.ai | Student Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*STYLES*/
+</style>
+</head>
+<body>
+<a class="skip-link" href="#workspace">Skip to content</a>
+<div class="shell">
+  <aside class="student-rail" id="student-rail" aria-label="Student portal navigation">
+    <div class="rail-top">
+      <button class="rail-brand" data-nav="dashboard" aria-label="DreamCollege.ai home"><span class="official-brand-logo" role="img" aria-label="DreamCollege.ai"></span></button>
+      <button class="rail-toggle" id="rail-toggle" data-sidebar-toggle aria-expanded="true" aria-controls="rail-navigation"></button>
+    </div>
+    <div class="rail-navigation" id="rail-navigation">
+      <nav class="rail-primary" id="product-module-nav" aria-label="Dashboard and planning modules"></nav>
+      <nav class="rail-personal" id="navigation" aria-label="Your information"></nav>
+      <details class="account-dropdown" id="account-dropdown">
+        <summary class="account-trigger" aria-label="Student account and preview settings"><span class="header-avatar" id="student-avatar" aria-hidden="true"></span><span class="account-copy"><strong id="student-name"></strong><span id="student-grade"></span></span><span class="account-caret" id="account-caret" aria-hidden="true"></span></summary>
+        <div class="account-panel">
+          <p class="account-note">Prototype preview settings</p>
+          <label>Preview as grade<select id="grade-preview" data-dashboard-grade></select></label>
+          <label>Sample student<select id="student-preview"><option value="returning">Alex, plan under way</option><option value="new">New student, first visit</option></select></label>
+          <label>Edition<select id="edition-preview"><option>School Edition</option><option>Individual Edition</option></select></label>
+        </div>
+      </details>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="page-top"><div class="page-crumb" id="breadcrumb"></div><button class="tour-open" id="tour-open" data-tour="open"></button></div>
+    <div class="workspace" id="workspace" tabindex="-1"><noscript>Turn on JavaScript to use the student portal prototype.</noscript></div>
+  </main>
+</div>
+<button type="button" class="susan-launcher" id="susan-launcher" data-susan-toggle aria-expanded="false" aria-controls="susan-dialog"><span class="susan-avatar" aria-hidden="true"></span><span>Ask Susan</span></button>
+<section class="susan-panel" id="susan-dialog" role="dialog" aria-modal="false" aria-labelledby="susan-title" hidden>
+  <header class="susan-head"><span class="susan-avatar" aria-hidden="true"></span><div class="susan-head-copy"><strong id="susan-title">Ask Susan</strong><small>AI college and career counselor, preview</small></div><button type="button" class="susan-close" data-susan-close aria-label="Close Ask Susan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <div class="susan-context" id="susan-context"></div>
+  <div class="susan-log" id="susan-log" role="log" aria-live="polite" aria-relevant="additions text"></div>
+  <div class="susan-suggestions" id="susan-suggestions" aria-label="Suggested questions"></div>
+  <form class="susan-compose" id="susan-compose"><input id="susan-input" name="question" autocomplete="off" maxlength="500" placeholder="Ask a question" aria-label="Ask Susan a question"><button type="submit" class="btn violet">Send</button></form>
+  <p class="susan-note">Sample guidance only. Live AI is not connected.</p>
+</section>
+<div class="toast hide" id="toast" role="status"></div>
+<script>
+/*SCRIPT*/
+</script>
+</body>
+</html>

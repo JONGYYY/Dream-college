@@ -1,0 +1,14 @@
+:root{
+--page:#f8f8fc;--surface:#fff;--sunk:#f0f0f7;--line:#e2e1ec;--line-strong:#8b8893;--line-mid:#c9c7ce;
+--text:#1d1a26;--text-2:#55515e;--text-3:#6c6875;
+--violet:#4b34a8;--violet-hover:#3d2a8c;--violet-deep:#2e2163;--violet-tint:#efedf8;--on-violet:#fff;--on-violet-2:#d5cff0;
+--sun:#ffb92e;--sun-hover:#f7a80f;--on-sun:#2b1f63;--night:#2b1f63;--blue:#2b62bf;--blue-tint:#e4eefc;--rose:#b0356d;--rose-tint:#fbe7ef;
+--good:#1c6e46;--good-tint:#e9f4ee;--warn:#855000;--warn-tint:#fbf1de;--bad:#ad2a20;--bad-tint:#fbeceb;
+--f13:13px;--f14:14px;--f16:16px;--f20:20px;--f24:24px;--f30:32px;--f36:36px;
+--r-control:8px;--r-card:14px;--r-tag:6px;
+--ease:cubic-bezier(.22,1,.36,1);--fast:140ms;--med:200ms;
+--font:Figtree,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+--display:Gabarito,Figtree,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+--rail:256px}
+/* Each module has a color. Violet is the default. */
+[data-tone]{--tone:var(--violet);--tone-tint:#ece8fb}[data-tone=discover]{--tone:var(--blue);--tone-tint:var(--blue-tint)}[data-tone=apply]{--tone:var(--rose);--tone-tint:var(--rose-tint)}[data-tone=fund]{--tone:var(--night);--tone-tint:#e3e0f3}

@@ -1,0 +1,42 @@
+.mod-page{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start}
+.mod-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
+.mod-note{margin-bottom:16px;font-size:var(--f14);color:var(--text-2)}
+/* Vertical route: stops joined by one thin line */
+.mod-step{position:relative;display:grid;grid-template-columns:20px minmax(0,1fr);gap:16px;padding-bottom:18px}
+.mod-step:last-child{padding-bottom:0}
+.mod-step>.stop{margin-top:2px;position:relative}
+.mod-step:not(:last-child)::before{content:"";position:absolute;left:9px;top:26px;bottom:2px;width:1.5px;background:var(--line-mid)}
+.mod-step.done:not(:last-child)::before{background:var(--violet)}
+.mod-step.open>.stop{margin-top:26px}.mod-step.open:not(:last-child)::before{top:50px}
+.mod-step.open:not(:first-child)::after{content:"";position:absolute;left:9px;top:-2px;height:24px;width:1.5px;background:var(--line-mid)}
+.mod-step.done+.mod-step.open::after{background:var(--violet)}
+.mod-step-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.mod-step-name{padding:0;border:0;background:none;font-weight:600;text-align:left;text-underline-offset:3px}.mod-step-name:hover{text-decoration:underline}
+.mod-step-word{flex:none;font-size:var(--f14);color:var(--text-2)}.mod-step-word.now{color:var(--violet);font-weight:500}
+.mod-step-outcome{font-size:var(--f14);color:var(--text-2)}.mod-step-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 16px}.mod-step-line>.linkbtn{font-size:var(--f14)}
+.mod-open .mod-step-name{font-size:var(--f20);line-height:1.3}
+.mod-open .mod-step-outcome{margin-top:4px;font-size:var(--f16)}
+.mod-open-detail{margin-top:12px;max-width:60ch}
+.mod-needs{display:grid;gap:8px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line);font-size:var(--f14)}
+.mod-needs>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px}
+.mod-needs dt{display:flex;align-items:center;align-self:start;gap:8px;font-weight:500;color:var(--text-2)}.mod-needs .ico,.mod-state .ico{width:16px;height:16px}
+.mod-needs .good dt,.mod-state.good{color:var(--good)}.mod-needs .warn dt,.mod-state.warn{color:var(--warn)}
+.mod-needs-none{margin-top:12px;font-size:var(--f14);color:var(--text-2)}
+.mod-open-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:20px}
+.mod-blocked{display:flex;gap:8px;margin:16px 0 20px;font-size:var(--f14);color:var(--text-2)}
+/* Panel: plain list, no box */
+.mod-panel{font-size:var(--f14)}
+.mod-subhead{margin-top:32px;margin-bottom:8px}
+.mod-list,.mod-bands,.mod-facts{border-block:1px solid var(--line)}.mod-list>li{padding:12px 0}
+.mod-pair{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mod-state{display:inline-flex;align-items:center;gap:6px;color:var(--text-2);white-space:nowrap}.mod-state .stop{width:12px;height:12px;margin:0 2px}
+.mod-band,.mod-facts>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px 0}
+.mod-band dt,.mod-facts dt{font-weight:500}.mod-band li+li{margin-top:8px}
+.mod-app>div{display:flex;align-items:baseline;justify-content:space-between;gap:16px}.mod-app>div+div{margin-top:4px}.mod-app>div>:last-child{text-align:right}.mod-app .mod-state{align-items:center}
+.mod-panel-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px}
+.mod-panel .mod-note{margin:12px 0 0}.mod-empty{padding:16px}
+.mod-watch{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-size:var(--f14)}
+.mod-watch summary{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 8px;min-height:44px;color:var(--text-2);font-weight:500}.mod-watch summary:hover{color:var(--text)}.mod-watch summary .muted{font-weight:400}
+.mod-watch>div{max-width:68ch;padding:8px 0}.mod-watch h3{font-size:var(--f14)}.mod-watch p{margin-top:4px;color:var(--text-2)}
+@media(max-width:1180px){.mod-page{grid-template-columns:minmax(0,1fr);gap:48px}}
+@media(max-width:640px){.mod-step{gap:12px}.mod-step.open>.stop{margin-top:18px}.mod-step.open:not(:last-child)::before{top:42px}.mod-step.open:not(:first-child)::after{height:16px}.mod-open-actions .btn,.mod-open>.btn{width:100%}}
